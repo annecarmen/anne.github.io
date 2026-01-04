@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Respira • Bem-Estar Emocional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🌱 Vamos olhar um pouco pro nosso interior?</h1>
+    <p>Um espaço para desacelerar</p>
+    <button id="toggleTema">🌙</button>
+  </header>
+
+  <main>
+
+<section class="card">
+  <h2>🌤️ Check-in emocional</h2>
+  <p>Como você está se sentindo agora?</p>
+
+  <select id="checkin">
+    <option value="">Selecione</option>
+    <option>Calmo(a)</option>
+    <option>Cansado(a)</option>
+    <option>Ansioso(a)</option>
+    <option>Sobrecarregado(a)</option>
+  </select>
+
+  <p id="respostaCheckin"></p>
+</section>
+
+    <!-- QUESTIONÁRIO -->
+    <section class="card">
+      <h2>🧠 Como você tem se sentido? </h2>
+
+      <div class="progresso">
+  <div id="barra"></div>
+    </div>
+
+
+      <form id="quiz">
+        <p>1. Tenho me sentido ansioso(a) com frequência</p>
+        <select required>
+          <option value="">Selecione</option>
+          <option value="0">Nunca</option>
+          <option value="1">Às vezes</option>
+          <option value="2">Frequentemente</option>
+        </select>
+
+        <p>2. Tenho dificuldade para relaxar</p>
+        <select required>
+          <option value="">Selecione</option>
+          <option value="0">Nunca</option>
+          <option value="1">Às vezes</option>
+          <option value="2">Frequentemente</option>
+        </select>
+
+        <p>3. Me sinto sobrecarregado(a)</p>
+        <select required>
+          <option value="">Selecione</option>
+          <option value="0">Nunca</option>
+          <option value="1">Às vezes</option>
+          <option value="2">Frequentemente</option>
+        </select>
+
+        <button type="submit">Ver resultado</button>
+      </form>
+
+      <p id="resultadoQuiz"></p>
+    </section>
+
+    <!-- RESPIRAÇÃO -->
+    <section class="card">
+        <div id="circulo"></div>
+      <h2>🧘 Respiração guiada</h2>
+      <p id="respiracaoTexto">Clique para começar</p>
+      <button onclick="iniciarRespiracao()">Iniciar</button>
+    </section>
+
+    <!-- FRASES -->
+    <section class="card">
+      <h2>💬 Frase do momento</h2>
+      <p id="frase"></p>
+      <button onclick="novaFrase()">Nova frase</button>
+    </section>
+
+    <!-- AJUDA -->
+    <section class="card ajuda">
+      <h2>🤍 Você não está sozinho(a)</h2>
+      <p>
+        Se você sente que precisa de apoio, procurar ajuda profissional
+        é um ato de cuidado consigo mesmo(a).  
+        Terapia faz bem 💙
+      </p>
+
+      <p class="alerta">
+        Se precisar de ajuda imediata, entre em contato com o
+        <strong>CVV – Centro de Valorização da Vida</strong><br>
+        📞 Ligue <strong>188</strong> (Brasil) — atendimento 24h, gratuito
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Cuidar da mente também é prioridade 🌿</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
